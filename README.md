@@ -26,13 +26,4 @@ You can deploy this on [Render](https://render.com) for free.
     *   Commit: `git commit -m "Initial commit"`
     *   Create a GitHub repo and push.
 
-2.  **Deploy on Render**:
-    *   Create a **Web Service**.
-    *   Connect your repo.
-    *   **Runtime**: Python 3
-    *   **Build Command**: `pip install -r requirements.txt`
-    *   **Start Command**: `python server.py`
-    *   Select **Free** plan.
 
-3.  **Use it**:
-    *   Your SSE URL will be: `https://<your-app>.onrender.com/sse`
